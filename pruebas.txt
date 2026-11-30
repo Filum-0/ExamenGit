@@ -1,0 +1,3 @@
+Archivo utilizado para realizar pruebas con Git.
+
+Segunda modificación del archivo de pruebas.
