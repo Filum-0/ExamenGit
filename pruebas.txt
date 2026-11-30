@@ -1,3 +1,7 @@
 Archivo utilizado para realizar pruebas con Git.
 
 Segunda modificación del archivo de pruebas.
+
+## Autor
+
+Proyecto realizado por un alumno de DAM
